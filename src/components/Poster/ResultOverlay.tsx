@@ -53,7 +53,7 @@ export function ResultOverlay() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-black/90 backdrop-blur-sm px-4 py-6"
+          className="fixed inset-0 z-50 flex flex-col items-center justify-center overflow-y-auto bg-black/90 backdrop-blur-sm px-4 py-6"
         >
           {isDone && (
             <button
@@ -84,11 +84,14 @@ export function ResultOverlay() {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.35 }}
-              className="flex flex-col items-center gap-5 w-full max-w-sm"
+              className="my-auto flex w-full max-w-[560px] flex-col items-center gap-4"
             >
               <div
-                className="relative w-full rounded-2xl overflow-hidden shadow-2xl"
-                style={{ aspectRatio: POSTER_ASPECT_RATIO }}
+                className="relative shrink-0 rounded-2xl overflow-hidden shadow-2xl"
+                style={{
+                  aspectRatio: POSTER_ASPECT_RATIO,
+                  width: "min(100%, 45.8svh, 800px)",
+                }}
               >
                 <Image
                   src={finalImageUrl}

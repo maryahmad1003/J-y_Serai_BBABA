@@ -27,7 +27,7 @@ export function PosterCanvas() {
         fill
         priority
         unoptimized
-        sizes="(max-width: 768px) 100vw, 480px"
+        sizes="(max-width: 800px) 100vw, 800px"
         className="object-contain pointer-events-none select-none"
       />
 
@@ -40,7 +40,7 @@ export function PosterCanvas() {
         animate={{ opacity: 1 }}
         whileHover="hover"
         transition={{ duration: 0.5 }}
-        className="group absolute rounded-full cursor-pointer outline-none"
+        className="group absolute rounded-full cursor-pointer outline-none focus-visible:ring-4 focus-visible:ring-[#14643b]/50"
         style={{
           left: `${circle.leftPercent}%`,
           top: `${circle.topPercent}%`,
@@ -50,12 +50,12 @@ export function PosterCanvas() {
       >
         <motion.div
           variants={{
-            hover: { boxShadow: "0 0 0 5px rgba(80, 80, 80, 0.2)" },
+            hover: { boxShadow: "0 0 0 5px rgba(20, 100, 59, 0.2)" },
           }}
-          className="absolute inset-[4%] rounded-full flex flex-col items-center justify-center gap-2 bg-gray-500/75 backdrop-blur-[1px] transition-shadow"
+          className="absolute inset-0 rounded-full flex flex-col items-center justify-center gap-2 transition-shadow"
         >
-          <Camera className="text-white drop-shadow" size="24%" strokeWidth={1.8} />
-          <span className="text-white text-xs sm:text-sm font-semibold tracking-tight text-center px-2 drop-shadow leading-tight">
+          <Camera className="text-[#14643b]" size="24%" strokeWidth={1.8} />
+          <span className="text-[#14643b] text-xs sm:text-sm font-semibold tracking-tight text-center px-2 leading-tight">
             Cliquez pour insérer
           </span>
         </motion.div>

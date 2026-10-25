@@ -14,9 +14,9 @@ export const TEMPLATE_CONFIG = {
 
   /** Zone circulaire réservée à la photo de l'utilisateur (coordonnées en px, base = width/height ci-dessus) */
   circle: {
-    centerX: 293,
-    centerY: 964,
-    radius: 175,
+    centerX: 300,
+    centerY: 900,
+    radius: 243,
   },
 
   /** La photo remplit le cercle sans marge blanche */
