@@ -28,21 +28,21 @@ export const TEMPLATE_CONFIG = {
   export: {
     mimeType: "image/png" as const,
     quality: 1,
-    fileName: "magal-juddu-jy-serai.png",
+    fileName: "ziarra_mame_asta_ndianka.png",
   },
 } as const;
 
 export const EVENT_INFO = {
-  editionLabel: "Caravane",
-  editionTitle: "Programme de Tourisme Religieux",
-  eventName: "Magal Juddu",
-  eventNameSecondary: "Taïba Niassène",
-  date: "",
-  location: "Taïba Niassène",
+  editionLabel: "22ème édition",
+  editionTitle: "ziarra dédiée à Mame Astou Ndianka",
+  eventName: "mere de notre guide sprituelle",
+  eventNameSecondary: "kaolack",
+  date: "12 decembre",
+  location: "kaolack",
   time: "",
   ctaText: "J'y serai",
-  contactPhones: ["78 151 82 82", "76 996 30 08", "78 220 11 03"],
-  organizer: "Khadimoul Fayda",
+  contactPhones: ["785423763", "775795596", "774572659"],
+  organizer: "Medina Baye Kaolack",
 } as const;
 
 /** Coordonnées relatives (en % de la largeur/hauteur du cercle) utilisées par le recadreur */

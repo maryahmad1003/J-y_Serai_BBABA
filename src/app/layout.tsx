@@ -3,9 +3,9 @@ import { Toaster } from "sonner";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Caravane du Magal Juddu — J'y serai",
+  title: "J'y serai, a la ziarra",
   description:
-    "Ajoutez votre photo au cercle de l'affiche de la caravane du Magal Juddu à Taïba Niassène.",
+    "Ajoutez votre photo",
 };
 
 export const viewport: Viewport = {

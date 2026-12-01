@@ -23,7 +23,7 @@ export function PosterCanvas() {
       {/* Affiche officielle — fond jamais modifié */}
       <Image
         src={TEMPLATE_CONFIG.background}
-        alt="Affiche de la caravane du Magal Juddu à Taïba Niassène"
+        alt="affiche a la 22 eme edition de la ziarra dedie a mame astou ndianka"
         fill
         priority
         unoptimized
