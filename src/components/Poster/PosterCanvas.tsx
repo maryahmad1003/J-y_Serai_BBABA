@@ -34,7 +34,7 @@ export function PosterCanvas() {
       {/* Zone interactive circulaire */}
       <motion.button
         type="button"
-        aria-label="Cliquez pour insérer votre photo"
+        aria-label="Ajoutez votre photo"
         onClick={handleClick}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
@@ -56,7 +56,7 @@ export function PosterCanvas() {
         >
           <Camera className="text-[#14643b]" size="24%" strokeWidth={1.8} />
           <span className="text-[#14643b] text-xs sm:text-sm font-semibold tracking-tight text-center px-2 leading-tight">
-            Cliquez pour insérer
+            Ajoutez votre photo
           </span>
         </motion.div>
       </motion.button>

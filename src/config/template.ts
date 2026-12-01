@@ -6,17 +6,17 @@
 
 export const TEMPLATE_CONFIG = {
   /** Image de fond officielle (affiche complète, non modifiable) */
-  background: "/assets/poster-accueil.png",
+  background: "/assets/affiche-personnalisee.png",
 
   /** Dimensions natives de l'image de fond (px) */
-  width: 1053,
-  height: 1494,
+  width: 387,
+  height: 691,
 
   /** Zone circulaire réservée à la photo de l'utilisateur (coordonnées en px, base = width/height ci-dessus) */
   circle: {
-    centerX: 300,
-    centerY: 900,
-    radius: 243,
+    centerX: 193,
+    centerY: 326,
+    radius: 84,
   },
 
   /** La photo remplit le cercle sans marge blanche */

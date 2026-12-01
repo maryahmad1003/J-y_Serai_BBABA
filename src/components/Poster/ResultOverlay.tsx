@@ -90,7 +90,7 @@ export function ResultOverlay() {
                 className="relative shrink-0 rounded-2xl overflow-hidden shadow-2xl"
                 style={{
                   aspectRatio: POSTER_ASPECT_RATIO,
-                  width: "min(100%, 45.8svh, 800px)",
+                  width: "min(100%, 36.4svh, 800px)",
                 }}
               >
                 <Image
